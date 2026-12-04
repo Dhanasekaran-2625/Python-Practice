@@ -1,0 +1,32 @@
+def check_pin(entered_pin):
+    correct_pin = 1234
+
+    if entered_pin == correct_pin:
+        return True
+    else:
+        return False
+
+
+def bank_action(action_type, entered_pin):
+
+    result = check_pin(entered_pin)
+
+    if result == True:
+
+        if action_type == "balance":
+            print("Your account balance is ₹20,000")
+
+        elif action_type == "withdraw":
+            print("withdrawal successful!")
+
+        else:
+            print("Invalid action")
+
+    else:
+        print("Incorrect PIN, access denied.")
+
+
+
+bank_action("balance", 1234)
+bank_action("withdraw", 1234)
+bank_action("balance", 5678)
