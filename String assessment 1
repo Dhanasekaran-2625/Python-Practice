@@ -1,0 +1,21 @@
+first_name = input("Enter your first name: ")
+print(first_name)
+second_name = input("Enter your first second name: ")
+print(second_name)
+full_name = first_name + " " + second_name
+print(f"full name : {full_name}")
+full_name_upper = (f"full name : {full_name.upper()}")
+print(full_name_upper)
+full_name_lower = (f"full name : {full_name.lower()}")
+print(full_name_lower)
+print(f"length of full name :{len(full_name)}")
+for charecter in full_name :
+    if charecter == " ":
+       continue
+    print(charecter)
+if full_name.startswith("s"):
+   print("ok")
+else:
+   print("not ok")
+print("firts 3 char:",full_name[:3])
+print("last 3 char:",full_name[-3:])
