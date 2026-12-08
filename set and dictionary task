@@ -1,0 +1,29 @@
+set1 = set()
+for i in range(10):
+    num = int(input("Enter the number: "))
+    set1.add(num)
+
+print("Unique numbers:", set1)
+
+set1.add(101)
+set1.add(105)
+print("After adding:", set1)
+
+set1.discard(55)
+set1.discard(50)
+print("After removing:", set1)
+
+check_number = 101
+if check_number in set1:
+    print("Number found:", check_number)
+else:
+    print("Number not found:", check_number)
+
+set2 = {45, 30, 100, 105, 23}
+print("Set 2:", set2)
+
+print("Union:", set1.union(set2))
+print("Intersection:", set1.intersection(set2))
+print("Difference (set1 - set2):", set1.difference(set2))
+
+print("Total unique elements in set1:", len(set1))
