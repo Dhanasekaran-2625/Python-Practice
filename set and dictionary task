@@ -27,3 +27,37 @@ print("Intersection:", set1.intersection(set2))
 print("Difference (set1 - set2):", set1.difference(set2))
 
 print("Total unique elements in set1:", len(set1))
+
+
+
+#Task 2
+employee = {
+    "id": 101,
+    "name": "Arun",
+    "age": 28,
+    "department": "IT",
+    "salary": 45000
+}
+
+print("Employee details:", employee)
+print("Name:", employee["name"])
+print("Salary:", employee["salary"])
+
+employee["experience"] = 3
+print("After adding experience:", employee)
+employee["salary"] = 50000
+print("After updating salary:", employee)
+
+removed_age = employee.pop("age")
+print("Removed age:", removed_age)
+print("After removing age:", employee)
+print("Keys:", employee.keys())
+print("Values:", employee.values())
+
+for key, value in employee.items():
+    print(key, ":", value)
+    
+if "department" in employee:
+    print("Department key exists:", employee["department"])
+else:
+    print("Department key not found")
