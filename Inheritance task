@@ -1,0 +1,43 @@
+class Vehicle:
+    def __init__(self, brand, model):
+        self.brand = brand
+        self.model = model
+
+    def display_details(self):
+        print("Brand:", self.brand)
+        print("Model:", self.model)
+
+
+class Car(Vehicle):
+    def __init__(self, brand, model, fuel_type, seats):
+        super().__init__(brand, model)
+        self.fuel_type = fuel_type
+        self.seats = seats
+
+    def display_details(self):
+        super().display_details()
+        print("Fuel Type:", self.fuel_type)
+        print("Number of Seats:", self.seats)
+
+
+class Bike(Vehicle):
+    def __init__(self, brand, model, engine_capacity, mileage):
+        super().__init__(brand, model)
+        self.engine_capacity = engine_capacity
+        self.mileage = mileage
+
+    def display_details(self):
+        super().display_details()
+        print("Engine Capacity:", self.engine_capacity)
+        print("Mileage:", self.mileage)
+
+
+car = Car("Toyota", "Innova", "Diesel", 7)
+print("Car Details")
+car.display_details()
+
+print()
+
+bike = Bike("Honda", "Shine", "125cc", "55 km/l")
+print("Bike Details")
+bike.display_details()
