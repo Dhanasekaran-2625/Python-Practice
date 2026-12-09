@@ -55,7 +55,6 @@ class Rectangle:
         print("Area:", self.area())
 
 
-# Example usage
 obj1 = Laptop("Dell", "Intel i5", "8GB", "512GB SSD")
 obj1.display()
 
