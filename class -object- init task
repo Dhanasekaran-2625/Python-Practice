@@ -58,7 +58,7 @@ class Rectangle:
 obj1 = Laptop("Dell", "Intel i5", "8GB", "512GB SSD")
 obj1.display()
 
-obj2 = Product("V69", "Vivo", 1, 31500.50)
+obj2 = Product("V69", "Vivo", 1, 31500)
 obj2.display()
 
 obj3 = Movie("Ramayana", "Namith Malhotra", "Tamil", 2026)
