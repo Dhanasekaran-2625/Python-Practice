@@ -1,0 +1,21 @@
+class Student:
+    def __init__(self, name, marks):
+        self.__name = name
+        self.__marks = marks
+
+    def update_marks(self, marks):
+        self.__marks = marks
+
+    def display_details(self):
+        print("Name:", self.__name)
+        print("Marks:", self.__marks)
+
+
+obj = Student("Shiva", 85)
+obj.display_details()
+
+obj.update_marks(90)
+obj.display_details()
+
+obj.__marks = 100
+obj.display_details()  
