@@ -1,0 +1,69 @@
+class Laptop:
+    def __init__(self, brand, processor, ram, storage):
+        self.brand = brand
+        self.processor = processor
+        self.ram = ram
+        self.storage = storage
+
+    def display(self):
+        print("Laptop Configuration")
+        print("Brand:", self.brand)
+        print("Processor:", self.processor)
+        print("RAM:", self.ram)
+        print("Storage:", self.storage)
+
+
+class Product:
+    def __init__(self, product_id, name, quantity, price):
+        self.product_id = product_id
+        self.name = name
+        self.quantity = quantity
+        self.price = price
+
+    def display(self):
+        print("Product ID:", self.product_id)
+        print("Product Name:", self.name)
+        print("Quantity:", self.quantity)
+        print("Price:", self.price)
+
+
+class Movie:
+    def __init__(self, name, director, language, year):
+        self.name = name
+        self.director = director
+        self.language = language
+        self.year = year
+
+    def display(self):
+        print("Movie Name:", self.name)
+        print("Director:", self.director)
+        print("Language:", self.language)
+        print("Release Year:", self.year)
+
+
+class Rectangle:
+    def __init__(self, length, breadth):
+        self.length = length
+        self.breadth = breadth
+
+    def area(self):
+        return self.length * self.breadth
+
+    def display(self):
+        print("Length:", self.length)
+        print("Breadth:", self.breadth)
+        print("Area:", self.area())
+
+
+# Example usage
+obj1 = Laptop("Dell", "Intel i5", "8GB", "512GB SSD")
+obj1.display()
+
+obj2 = Product(101, "Keyboard", 10, 1500.50)
+obj2.display()
+
+obj3 = Movie("Inception", "Christopher Nolan", "English", 2010)
+obj3.display()
+
+obj4 = Rectangle(10, 5)
+obj4.display()
