@@ -1,0 +1,46 @@
+class Employee:
+    def __init__(self, name):
+        self.name = name
+
+    def calculate_salary(self):
+        pass
+
+
+class PermanentEmployee(Employee):
+    def __init__(self, name, basic_salary, bonus):
+        super().__init__(name)
+        self.basic_salary = basic_salary
+        self.bonus = bonus
+
+    def calculate_salary(self):
+        return self.basic_salary + self.bonus
+
+
+class ContractEmployee(Employee):
+    def __init__(self, name, working_hours, hourly_rate):
+        super().__init__(name)
+        self.working_hours = working_hours
+        self.hourly_rate = hourly_rate
+
+    def calculate_salary(self):
+        return self.working_hours * self.hourly_rate
+
+
+class Intern(Employee):
+    def __init__(self, name, daily_stipend, working_days):
+        super().__init__(name)
+        self.daily_stipend = daily_stipend
+        self.working_days = working_days
+
+    def calculate_salary(self):
+        return self.daily_stipend * self.working_days
+
+
+emp1 = [PermanentEmployee("shiva", 60000, 5000)]
+emp2 = [ContractEmployee("Priya", 120, 350)]
+emp3 = [Intern("Karthik", 500, 50)]
+
+employees = emp1 + emp2 + emp3
+
+for emp in employees:
+    print(emp.name, "- Salary:", emp.calculate_salary())
